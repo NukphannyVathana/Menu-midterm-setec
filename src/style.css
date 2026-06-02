@@ -1,0 +1,109 @@
+/* ===== GLOBAL RESET & BASE ===== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Cambodian-inspired color palette */
+  --clr-green-deep: #1a3c2a;
+  --clr-green-dark: #234d35;
+  --clr-green-mid: #2d6a4f;
+  --clr-green-light: #40916c;
+  --clr-green-pale: #e8f5e9;
+
+  --clr-gold: #d4a843;
+  --clr-gold-light: #f0d98c;
+  --clr-gold-dark: #b8922e;
+
+  --clr-bg: #faf8f4;
+  --clr-bg-card: #ffffff;
+  --clr-bg-section: #f5f1eb;
+
+  --clr-text-primary: #1a1a1a;
+  --clr-text-secondary: #555555;
+  --clr-text-light: #f5f1eb;
+  --clr-text-muted: #888888;
+
+  --clr-border: #e0dcd4;
+  --clr-shadow: rgba(26, 60, 42, 0.08);
+
+  /* Typography */
+  --ff-khmer: 'Kantumruy Pro', 'Hanuman', sans-serif;
+  --ff-display: 'Playfair Display', 'Kantumruy Pro', serif;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--ff-khmer);
+  background-color: var(--clr-bg);
+  color: var(--clr-text-primary);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--clr-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--clr-green-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--clr-green-mid);
+}
+.hero__badge-icon {
+  width: 84px;
+  height: 84px;
+  margin-right: var(--space-sm);
+}
